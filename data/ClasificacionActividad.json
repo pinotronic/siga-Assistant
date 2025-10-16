@@ -1,0 +1,114 @@
+{
+	"Desarrollo Institucional": {
+		"Actividad": [
+			"Capacitación C#",
+			"Capacitación ColdFusion",
+			"Capacitación del mes de profesionalización",
+			"Capacitación herramientas GPT",
+			"Capacitación Indusoft",
+			"Capacitación Institucional",
+			"Capacitación JavaScript",
+			"Capacitación Kepserver",
+			"Capacitación MapServer",
+			"Capacitación PHP",
+			"Capacitación PLC",
+			"Capacitación REACT",
+			"Capacitación Telegraft",
+			"Evaluaciones (Capacitaciones, encuestas, evaluaciones)",
+			"Examen de evaluación para promoción interna",
+			"Examen de función pública"
+		]
+	},
+	"Gestion interna del departamento": {
+		"Actividad": [
+		"Bitácora de unidades vehiculares",
+		"Gestión de actividades a través de SIA",
+		"Gestión de Activos",
+		"Gestión de inventario",
+		"Gestión de taller",
+		"Mantenimiento de unidades vehiculares",
+		"Permisos especiales del personal del departamento",
+		"Reuniones para gestión de actividades del departamento",
+		"Seguimiento al combustible de unidades vehiculares"
+	]
+	},
+	"Operaciones de sistema de gestion":{
+		"Actividad": [
+			"Atencion a Fallas menores reportadas por usuarios",
+			"Atencion a usuarios por operacion de sistemas",
+			"Creacion de credenciales de usuarios de sistemas",
+			"Elavoracion de documentacion para gestion de sistemas",
+			"Elvaluacion de herramientas tecnologicas para el desempeño de las actividades",
+			"Mantenimiento de almacenamiento enfrainstructura de computo",
+			"Monitoreo de comportamiento de componentes de computo"
+		]
+	},
+	"Planificacion": {
+		"Actividad": [
+			"Actividades del SIA",
+			"Seguimiento a incorporacion de nuevas instalaciones",
+			" Seguimiento a Instalacion de instrumentacion faltante"
+		]
+	},
+		"00 Analisis": {
+		"Actividad": [
+			"Diagnostico de incidencia reportada",
+			"Elaboracion de Documentacion de analisis",
+			"Investigacion y evaluacion de productos de software o Hardware",
+			"Levantamiento de estatus actual de la infraestructura",
+			"Levantamiento de requerimientos de usuarios",
+			"Reunion de seguimientos para analisis de estatus o requerimientos"
+		]
+	},
+		"01 Diseño": {
+		"Actividad": [
+			"Elavoracion de diagramas de arquitectura",
+			"Elavoracion de diagrama de componentes",
+			"Elavoracion de diagrama de Componente",
+			"Elavoracion de diagrama de flujo de datos",
+			"Elavoracion de diagrama electrico",
+			"Elavoracion de diagrama entidad relacion",
+			"Elavoracion de diccionari / modelo de datos",
+			"Elavoracion de documentos de casos de uso o  bocetos de interface de usuario",
+			"Elaboracion de documento de direcciones IP",
+			"Elaboracion de documento de indexacion de instalaciones ",
+			"Elaboracion de terminos de referencia"
+		]
+	},
+		"02 Desarrollo": {
+		"Actividad": [
+			"Armado de gabinete de monitoreo / control",
+			"Configuracion de mapa de memoria para la comunicacion ELPRO",
+			"Configuracion de mapa de memoria para la comunicacion indusoft",
+			"Configuracion de variables de proceso en servidor OPC",
+			"Creacion / modificacion de codigo fuente",
+			"creacion / modificacion de objetos de la base de datos (SQL / NoSQL"
+		]
+	},
+		"03 Pruebas": {
+		"Actividad": [
+			"Despliegue de Artefactos de software / Hrdware en entornos de desarrollo / pruebas",
+			"Ejecucion y documentacion de pruebas de usuario final",
+			"Ejecusion y documentacion de pruebas locales",
+			"Elavoracion de reporte de evidencias de producto terminado"
+		]
+	},
+		"04 Implementacion": {
+		"Actividad": [
+			"Configuracion de instrumentos de monitoreo / control",
+			"Descarga y configuracion de programa PCL",
+			"Despliegue de artefactos de software / hardware en entornos productivos",
+			"Elaboracion de manual de usuario",
+			"Elabracvion de manual tecnico",
+			"Elaboracion de oficio de entrega de producto terminado",
+			"elaboracion de vales de salida de almacen",
+			"instalacion de ductos y cables para señalizacion de instrumentacion o suministros electicos",
+			"Instalacion de instrumento de medicion",
+			"Mantenimiento a instrumentacion actual",
+			"Manofactura de elementos mecanicos para soporte de instrumentos de campo ",
+			"modificacion de componentes de tablero en control en campo",
+			"Montado de tablero de control en campo",
+			"Recopilacion de documentos de evidencia para entrega"
+		]
+	}
+}

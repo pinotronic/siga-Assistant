@@ -1,0 +1,16 @@
+# Dependencias del proyecto SIGA Assistant
+
+# API de Anthropic para Claude
+anthropic==0.39.0
+
+# GUI moderna basada en Tkinter
+customtkinter==5.2.2
+
+# Gestión de variables de entorno
+python-dotenv==1.0.1
+
+# Validación de datos
+pydantic==2.10.3
+
+# Para manejo de JSON
+orjson==3.10.12
